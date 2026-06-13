@@ -1,0 +1,22 @@
+# ── Data — contains full copyrighted article text, never publish ──
+dataset/raw_articles.csv
+dataset/training_data.csv
+output/
+
+# ── Model weights — too big for GitHub (~1.6 GB), lives on Hugging Face ──
+training/bart-news-finetuned/
+training/logs/
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── OS / editor ──
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
