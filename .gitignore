@@ -14,9 +14,13 @@ __pycache__/
 .venv/
 venv/
 env/
+upload_hf.py
+.env
 
 # ── OS / editor ──
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+hf_model_card.md
