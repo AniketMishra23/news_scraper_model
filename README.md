@@ -49,7 +49,6 @@ Models/
 ├── main.py                      # ← run the whole pipeline with one command
 ├── section_prompts.py           # single source of truth: 20 section prompts,
 │                                #   keyword classifier, build_input() format
-├── compare_models.py            # benchmark vs sshleifer/distilbart-cnn-12-6
 ├── requirements.txt
 │
 ├── scraper/
@@ -57,8 +56,7 @@ Models/
 ├── dataset/
 │   ├── generate_summaries.py    # step 2 — classify + bootstrap labels
 │   ├── raw_articles.csv         #   (generated) scraped articles
-│   ├── training_data.csv        #   (generated) prompt-prefixed training pairs
-│   └── training_format_guide.md # reference: gold-standard examples per section
+│   └── training_data.csv        #   (generated) prompt-prefixed training pairs
 ├── training/
 │   ├── train.py                 # step 3 — fine-tune BART
 │   └── bart-news-finetuned/     #   (generated) the fine-tuned model (~1.6 GB)
